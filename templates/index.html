@@ -1,98 +1,126 @@
 {% extends "base.html" %}
 
-{% block title %}EcoMitted - Inicio{% endblock %}
+{% block title %}EcoCamilo - Inicio{% endblock %}
 
 {% block content %}
-<div id="carouselEco" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+<div id="carouselHero" class="carousel slide carousel-fade hero-carousel" data-bs-ride="carousel" data-bs-interval="5000">
     <div class="carousel-indicators">
-        <button type="button" data-bs-target="#carouselEco" data-bs-slide-to="0" class="active"></button>
-        <button type="button" data-bs-target="#carouselEco" data-bs-slide-to="1"></button>
-        <button type="button" data-bs-target="#carouselEco" data-bs-slide-to="2"></button>
-        <button type="button" data-bs-target="#carouselEco" data-bs-slide-to="3"></button>
+        <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="3"></button>
     </div>
     <div class="carousel-inner">
         <div class="carousel-item active">
-            <div class="carousel-bg" style="background: linear-gradient(135deg, #2ecc71, #27ae60);">
-                <div class="carousel-caption">
-                    <h1 class="display-3 fw-bold"><i class="fas fa-tint me-3"></i>Cuida el agua, cuidas la vida</h1>
-                    <p class="lead">Cada gota cuenta para nuestro futuro</p>
+            <div class="carousel-slide">
+                <div class="carousel-content">
+                    <h1 class="display-3 fw-bold" data-aos="fade-up">
+                        <i class="fas fa-hands-helping me-3"></i>
+                        Small actions, big changes
+                    </h1>
+                    <p class="lead" data-aos="fade-up" data-aos-delay="200">Pequeñas acciones, grandes cambios</p>
                 </div>
             </div>
         </div>
         <div class="carousel-item">
-            <div class="carousel-bg" style="background: linear-gradient(135deg, #16a085, #1abc9c);">
-                <div class="carousel-caption">
-                    <h1 class="display-3 fw-bold"><i class="fas fa-hands-helping me-3"></i>Pequeñas acciones, grandes cambios</h1>
-                    <p class="lead">Tu compromiso hace la diferencia</p>
+            <div class="carousel-slide slide-2">
+                <div class="carousel-content">
+                    <h1 class="display-3 fw-bold" data-aos="fade-up">
+                        <i class="fas fa-recycle me-3"></i>
+                        Recycle today for a better tomorrow
+                    </h1>
+                    <p class="lead" data-aos="fade-up" data-aos-delay="200">Recicla hoy por un mejor mañana</p>
                 </div>
             </div>
         </div>
         <div class="carousel-item">
-            <div class="carousel-bg" style="background: linear-gradient(135deg, #27ae60, #229954);">
-                <div class="carousel-caption">
-                    <h1 class="display-3 fw-bold"><i class="fas fa-tree me-3"></i>Siembra un árbol, siembra esperanza</h1>
-                    <p class="lead">El planeta es nuestro hogar común</p>
+            <div class="carousel-slide slide-3">
+                <div class="carousel-content">
+                    <h1 class="display-3 fw-bold" data-aos="fade-up">
+                        <i class="fas fa-leaf me-3"></i>
+                        ¡La Camilo Torres se pinta de verde!
+                    </h1>
+                    <p class="lead" data-aos="fade-up" data-aos-delay="200">Our IE now looks greener and full of life!</p>
                 </div>
             </div>
         </div>
         <div class="carousel-item">
-            <div class="carousel-bg" style="background: linear-gradient(135deg, #1abc9c, #16a085);">
-                <div class="carousel-caption">
-                    <h1 class="display-3 fw-bold"><i class="fas fa-recycle me-3"></i>Reduce, Reutiliza, Recicla</h1>
-                    <p class="lead">Juntos por un futuro sostenible</p>
+            <div class="carousel-slide slide-4">
+                <div class="carousel-content">
+                    <h1 class="display-3 fw-bold" data-aos="fade-up">
+                        <i class="fas fa-tree me-3"></i>
+                        Together for a sustainable future
+                    </h1>
+                    <p class="lead" data-aos="fade-up" data-aos-delay="200">Juntos por un futuro sostenible</p>
                 </div>
             </div>
         </div>
     </div>
-    <button class="carousel-control-prev" type="button" data-bs-target="#carouselEco" data-bs-slide="prev">
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselHero" data-bs-slide="prev">
         <span class="carousel-control-prev-icon"></span>
     </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#carouselEco" data-bs-slide="next">
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselHero" data-bs-slide="next">
         <span class="carousel-control-next-icon"></span>
     </button>
 </div>
 
 <section class="py-5">
     <div class="container">
-        <div class="row text-center mb-5">
-            <div class="col">
-                <h2 class="section-title">Bienvenidos a EcoMitted</h2>
-                <p class="lead text-muted">Proyecto Ambiental Escolar - I.E. Camilo Torres</p>
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-10">
+                <div class="intro-box" data-aos="fade-up">
+                    <h2 class="section-title text-center mb-4">
+                        <i class="fas fa-seedling me-2"></i>
+                        Proyecto Ambiental Escolar (PRAE)
+                    </h2>
+                    <p class="lead text-center mb-4">
+                        <strong>¡La Camilo Torres se pinta de verde!</strong>
+                    </p>
+                    <p class="text-center">
+                        El Proyecto Ambiental Escolar (PRAE) de la Institución Educativa Camilo Torres es una iniciativa 
+                        que busca transformar nuestra institución en un espacio más verde, sostenible y consciente del medio ambiente. 
+                        A través de jornadas de reciclaje, campañas de reforestación, bazares solidarios y alianzas estratégicas, 
+                        estamos formando generaciones comprometidas con el planeta.
+                    </p>
+                    <p class="text-center text-muted">
+                        <em>The Environmental School Project (PRAE) at Camilo Torres Educational Institution is an initiative 
+                        aimed at transforming our institution into a greener, more sustainable, and environmentally conscious space.</em>
+                    </p>
+                </div>
             </div>
         </div>
-        
+
         <div class="row g-4">
-            <div class="col-md-4">
-                <div class="card eco-card h-100 text-center">
-                    <div class="card-body">
-                        <div class="eco-icon mb-3">
-                            <i class="fas fa-globe-americas fa-3x text-success"></i>
-                        </div>
-                        <h3 class="card-title">Nuestra Misión</h3>
-                        <p class="card-text">Fomentar la conciencia ambiental en nuestra comunidad educativa a través de acciones concretas y sostenibles.</p>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-card text-center">
+                    <div class="feature-icon">
+                        <i class="fas fa-recycle fa-3x"></i>
                     </div>
+                    <h3>Reciclaje Activo</h3>
+                    <p>Active Recycling</p>
+                    <p class="text-muted">Jornadas periódicas que han recuperado más de 317 kg de materiales reciclables.</p>
                 </div>
             </div>
-            <div class="col-md-4">
-                <div class="card eco-card h-100 text-center">
-                    <div class="card-body">
-                        <div class="eco-icon mb-3">
-                            <i class="fas fa-users fa-3x text-success"></i>
-                        </div>
-                        <h3 class="card-title">Comunidad Activa</h3>
-                        <p class="card-text">Estudiantes, docentes y familias unidos por el compromiso con el medio ambiente y nuestro planeta.</p>
+            
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-card text-center">
+                    <div class="feature-icon">
+                        <i class="fas fa-hands-helping fa-3x"></i>
                     </div>
+                    <h3>Campañas Solidarias</h3>
+                    <p>Solidarity Campaigns</p>
+                    <p class="text-muted">Bazares de ropa usada y Botellas de Amor que ayudan al planeta y a la comunidad.</p>
                 </div>
             </div>
-            <div class="col-md-4">
-                <div class="card eco-card h-100 text-center">
-                    <div class="card-body">
-                        <div class="eco-icon mb-3">
-                            <i class="fas fa-lightbulb fa-3x text-success"></i>
-                        </div>
-                        <h3 class="card-title">Proyectos Innovadores</h3>
-                        <p class="card-text">Iniciativas creativas que transforman nuestro entorno escolar en un espacio más verde y sostenible.</p>
+            
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-card text-center">
+                    <div class="feature-icon">
+                        <i class="fas fa-tree fa-3x"></i>
                     </div>
+                    <h3>Espacios Verdes</h3>
+                    <p>Green Spaces</p>
+                    <p class="text-muted">Siembra y embellecimiento que transforma nuestro entorno educativo.</p>
                 </div>
             </div>
         </div>

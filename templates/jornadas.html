@@ -1,0 +1,143 @@
+{% extends "base.html" %}
+
+{% block title %}Jornadas PRAE - EcoCamilo{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div class="container">
+        <h1 class="display-4" data-aos="fade-up">
+            <i class="fas fa-recycle me-3"></i>Jornadas PRAE
+        </h1>
+        <p class="lead" data-aos="fade-up" data-aos-delay="100">Recycling Campaigns / Jornadas de Reciclaje</p>
+    </div>
+</div>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-10">
+                <div class="intro-box" data-aos="fade-up">
+                    <h2 class="text-center mb-4">Resultados de nuestras Jornadas de Reciclaje</h2>
+                    <p class="text-center lead">Results of Our Recycling Campaigns</p>
+                    <p class="text-center text-muted">
+                        Desde octubre 2024 hasta mayo 2025, hemos realizado cuatro jornadas exitosas de reciclaje, 
+                        demostrando el compromiso de nuestra comunidad educativa con el medio ambiente.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-10">
+                <div class="table-responsive" data-aos="fade-up">
+                    <table class="table table-eco table-hover">
+                        <thead>
+                            <tr>
+                                <th>Mes / Month</th>
+                                <th>Peso Recolectado / Weight Collected</th>
+                                <th>Valor Aportado / Value Contributed</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for item in recycling_data %}
+                            <tr>
+                                <td><strong>{{ item.mes }}</strong><br><small class="text-muted">{{ item.month }}</small></td>
+                                <td>{{ item.peso }}</td>
+                                <td>{{ item.valor }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                        <tfoot>
+                            <tr class="table-total">
+                                <th>Total</th>
+                                <th>317,1 kg</th>
+                                <th>$384.000</th>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+            <div class="col-md-6" data-aos="fade-right">
+                <div class="activity-card">
+                    <div class="activity-icon">
+                        <i class="fas fa-seedling fa-3x"></i>
+                    </div>
+                    <h3>Jornadas de Siembra</h3>
+                    <p class="subtitle">Planting Campaigns</p>
+                    <p>
+                        En octubre 2024 y mayo 2025, realizamos jornadas de siembra y embellecimiento que han transformado 
+                        nuestra institución. Estudiantes y docentes trabajaron juntos para plantar árboles, flores y 
+                        crear nuevos espacios verdes.
+                    </p>
+                    <div class="highlight-text">
+                        <i class="fas fa-quote-left me-2"></i>
+                        ¡Ahora nuestro IE luce más verde y lleno de vida!
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6" data-aos="fade-left">
+                <div class="activity-card">
+                    <div class="activity-icon">
+                        <i class="fas fa-broom fa-3x"></i>
+                    </div>
+                    <h3>Jornadas de Embellecimiento</h3>
+                    <p class="subtitle">Beautification Campaigns</p>
+                    <p>
+                        Las jornadas de embellecimiento incluyeron limpieza de áreas comunes, pintado de murales ecológicos, 
+                        y creación de jardines escolares. Cada actividad fue una oportunidad para aprender sobre el cuidado 
+                        del medio ambiente de forma práctica.
+                    </p>
+                    <div class="highlight-text">
+                        <i class="fas fa-quote-left me-2"></i>
+                        Now our IE looks greener and full of life!
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12">
+                <div class="impact-section" data-aos="zoom-in">
+                    <h2 class="text-center mb-4">
+                        <i class="fas fa-chart-line me-2"></i>Nuestro Impacto
+                    </h2>
+                    <div class="row text-center">
+                        <div class="col-md-3 col-6 mb-3">
+                            <div class="stat-box">
+                                <div class="stat-number">317+</div>
+                                <div class="stat-label">Kg Reciclados</div>
+                                <small>Kg Recycled</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6 mb-3">
+                            <div class="stat-box">
+                                <div class="stat-number">4</div>
+                                <div class="stat-label">Jornadas</div>
+                                <small>Campaigns</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6 mb-3">
+                            <div class="stat-box">
+                                <div class="stat-number">$384K</div>
+                                <div class="stat-label">Valor Generado</div>
+                                <small>Value Generated</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6 mb-3">
+                            <div class="stat-box">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label">Compromiso</div>
+                                <small>Commitment</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

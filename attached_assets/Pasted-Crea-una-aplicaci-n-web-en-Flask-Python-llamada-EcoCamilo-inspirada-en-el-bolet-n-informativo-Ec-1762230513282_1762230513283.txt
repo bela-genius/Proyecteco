@@ -1,0 +1,167 @@
+Crea una aplicación web en Flask (Python) llamada EcoCamilo, inspirada en el boletín informativo “Eco Camilo – ¡La Camilo Torres se pinta de verde!” de julio de 2025.
+
+🎯 Objetivo del sitio
+
+Mostrar las acciones del Proyecto Ambiental Escolar (PRAE) de la Institución Educativa Camilo Torres, resaltando sus campañas, logros y consejos ecológicos de forma moderna, bilingüe y atractiva.
+
+🌐 Estructura del sitio
+
+Página principal (/) con:
+
+Un slider animado con frases bilingües tipo:
+
+“Small actions, big changes / Pequeñas acciones, grandes cambios”
+
+“Recycle today for a better tomorrow / Recicla hoy por un mejor mañana”
+
+Un texto introductorio sobre el proyecto PRAE y el lema “¡La Camilo Torres se pinta de verde!”
+
+Un botón para alternar entre modo claro y modo oscuro.
+
+Menú de navegación (barra superior fija):
+
+🏡 Inicio
+
+♻️ Jornadas PRAE
+
+💬 Consejos Ecológicos
+
+👕 Bazar & Campañas
+
+🤝 Alianzas
+
+🌍 Contacto
+
+🍃 Contenido de cada sección
+
+1. Jornadas PRAE (/jornadas)
+Mostrar los resultados reales del boletín:
+
+Cuatro jornadas de reciclaje entre octubre 2024 y mayo 2025.
+
+Tabla o tarjetas dinámicas con los datos:
+
+Mes	Peso Recolectado	Valor Aportado
+Octubre 2024	75,1 kg	$97.100
+Febrero 2025	86 kg	$97.200
+Marzo 2025	71 kg	$92.700
+Mayo 2025	85 kg	$97.000
+
+Además, incluir fotos o animaciones de:
+
+Jornadas de siembra y embellecimiento (octubre 2024 y mayo 2025).
+
+Frase destacada:
+“Ahora nuestro IE luce más verde y llena de vida!”
+
+2. Consejos Ecológicos (/consejos)
+Mostrar 10 consejos útiles con íconos o tarjetas animadas:
+
+Reduce el uso de plásticos de un solo uso.
+
+Lleva tu propia botella reutilizable.
+
+Planta un árbol cada año.
+
+Separa los residuos correctamente.
+
+Apaga luces y dispositivos que no uses.
+
+Usa transporte sostenible o camina.
+
+Reutiliza ropa y materiales escolares.
+
+Promueve la educación ambiental.
+
+Cuida las fuentes de agua cercanas.
+
+Inspira a otros con tu ejemplo.
+
+Cada tarjeta debe tener el texto en español e inglés, con una leve animación al pasar el cursor.
+
+3. Bazar & Campañas (/bazar)
+
+Destacar el Bazar de Ropa Usada (junio 2025) con fotos y descripción:
+“Una economía que cuida el planeta y ayuda a quienes más lo necesitan.”
+
+Incluir también la campaña “Botellas de Amor”, con breve explicación:
+“Plastic that becomes help / ¡Plástico que se convierte en ayuda!”
+
+Mostrar imágenes de estudiantes recolectando botellas.
+
+4. Alianzas (/alianzas)
+
+Sección dedicada a la alianza con CORPOURABÁ.
+
+Texto:
+“Hemos participado en talleres, jornadas ambientales y charlas educativas. Nuestra meta: formar generaciones más conscientes.”
+
+Añadir logos, íconos ecológicos y animación suave de entrada.
+
+5. Contacto (/contacto)
+
+Formulario simple con: Nombre, Correo, Mensaje.
+
+Fondo con textura natural (hojas o madera).
+
+Texto bilingüe:
+“Get in touch with us / Contáctanos para unirte a nuestras actividades.”
+
+🧩 Diseño y características técnicas
+
+Framework: Flask (Python)
+
+Frontend: TailwindCSS o Bootstrap 5 + JavaScript para animaciones.
+
+Implementar modo oscuro/claro con un botón tipo “🌞/🌙”.
+
+Animaciones suaves al desplazarse (usar AOS.js o similar).
+
+Responsive (funciona bien en celular, tablet y PC).
+
+Paleta ecológica: tonos verdes, beige y marrón.
+
+Pie de página con:
+
+“EcoCamilo – Comprometidos con el planeta 🌎 | I.E. Camilo Torres | PRAE 2025”
+
+📂 Estructura de carpetas
+EcoCamilo/
+├── app.py
+├── templates/
+│   ├── index.html
+│   ├── jornadas.html
+│   ├── consejos.html
+│   ├── bazar.html
+│   ├── alianzas.html
+│   └── contacto.html
+├── static/
+│   ├── css/
+│   ├── js/
+│   └── img/
+├── requirements.txt
+└── Procfile
+
+🧰 Requisitos
+
+Flask
+
+Flask-Cors
+
+gunicorn (para Render)
+
+Contenido en requirements.txt:
+
+Flask==3.0.3
+Flask-Cors==4.0.0
+gunicorn==22.0.0
+
+💬 Extras
+
+Traducir algunos encabezados y frases clave al inglés.
+
+Añadir efectos “hover” en botones y tarjetas.
+
+Incluir íconos de FontAwesome relacionados con reciclaje, plantas y sostenibilidad.
+
+Optimizar imágenes con compresión ligera.
