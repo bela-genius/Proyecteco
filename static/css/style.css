@@ -1,0 +1,331 @@
+:root {
+    --eco-green: #2ecc71;
+    --eco-dark-green: #27ae60;
+    --eco-light-green: #a8e6cf;
+    --eco-teal: #16a085;
+    --eco-dark: #2c3e50;
+    --eco-light: #ecf0f1;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+.bg-eco {
+    background: linear-gradient(135deg, var(--eco-dark-green), var(--eco-teal));
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo-icon {
+    font-size: 1.8rem;
+}
+
+.brand-text {
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: all 0.3s ease;
+    margin: 0 5px;
+}
+
+.nav-link:hover {
+    transform: translateY(-2px);
+    color: var(--eco-light-green) !important;
+}
+
+.nav-link.active {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+.carousel-bg {
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 2rem;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.carousel-caption h1 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.section-title {
+    color: var(--eco-dark-green);
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.eco-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.eco-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(46, 204, 113, 0.3);
+}
+
+.eco-icon {
+    color: var(--eco-green);
+}
+
+.eco-icon-lg i {
+    color: var(--eco-green);
+}
+
+.page-header {
+    background: linear-gradient(135deg, var(--eco-dark-green), var(--eco-teal));
+    color: white;
+    padding: 4rem 0 3rem;
+    margin-bottom: 0;
+}
+
+.page-header h1 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.eco-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.eco-list li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.eco-list li:last-child {
+    border-bottom: none;
+}
+
+.eco-list li:before {
+    content: "✓";
+    color: var(--eco-green);
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.quote-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    position: relative;
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.quote-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(46, 204, 113, 0.2);
+}
+
+.quote-icon {
+    color: var(--eco-light-green);
+    font-size: 3rem;
+    opacity: 0.5;
+    position: absolute;
+    top: 10px;
+    left: 20px;
+}
+
+.blockquote {
+    margin-top: 2rem;
+    font-style: italic;
+    color: var(--eco-dark);
+}
+
+.blockquote-footer {
+    color: var(--eco-green);
+    font-weight: 500;
+}
+
+.inspiration-section {
+    background: linear-gradient(135deg, #e8f8f5, #d5f4e6);
+    padding: 3rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.commitment-card {
+    padding: 1.5rem;
+    background: white;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.commitment-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(46, 204, 113, 0.3);
+}
+
+.prae-intro {
+    background: linear-gradient(135deg, #e8f8f5, #d5f4e6);
+    padding: 2rem;
+    border-radius: 15px;
+}
+
+.prae-card {
+    border-left: 5px solid var(--eco-green);
+}
+
+.prae-icon {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.prae-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.prae-list li {
+    padding: 0.7rem 0;
+}
+
+.timeline-section {
+    background: white;
+    padding: 3rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-card {
+    text-align: center;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #e8f8f5, #d5f4e6);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.timeline-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(46, 204, 113, 0.3);
+}
+
+.timeline-icon {
+    font-size: 2.5rem;
+    color: var(--eco-green);
+    margin-bottom: 1rem;
+}
+
+.impact-section {
+    background: linear-gradient(135deg, var(--eco-dark-green), var(--eco-teal));
+    color: white;
+    padding: 3rem;
+    border-radius: 15px;
+}
+
+.impact-stat {
+    padding: 1.5rem;
+}
+
+.stat-number {
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--eco-light-green);
+}
+
+.stat-label {
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+}
+
+.contact-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.form-control:focus {
+    border-color: var(--eco-green);
+    box-shadow: 0 0 0 0.2rem rgba(46, 204, 113, 0.25);
+}
+
+.btn-eco {
+    background: linear-gradient(135deg, var(--eco-dark-green), var(--eco-teal));
+    border: none;
+    color: white;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-eco:hover {
+    background: linear-gradient(135deg, var(--eco-teal), var(--eco-dark-green));
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(46, 204, 113, 0.4);
+    color: white;
+}
+
+.info-card {
+    padding: 2rem;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(46, 204, 113, 0.2);
+}
+
+.footer {
+    margin-top: auto;
+}
+
+.footer p {
+    font-size: 1rem;
+}
+
+.social-icons i {
+    font-size: 1.5rem;
+    margin: 0 5px;
+}
+
+@media (max-width: 768px) {
+    .carousel-bg {
+        height: 350px;
+    }
+    
+    .carousel-caption h1 {
+        font-size: 1.8rem;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    .page-header {
+        padding: 2rem 0 1.5rem;
+    }
+    
+    .page-header h1 {
+        font-size: 2rem;
+    }
+}
