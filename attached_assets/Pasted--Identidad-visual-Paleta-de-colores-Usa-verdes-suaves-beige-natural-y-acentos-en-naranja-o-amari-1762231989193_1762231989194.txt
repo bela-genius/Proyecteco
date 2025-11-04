@@ -1,0 +1,112 @@
+. Identidad visual
+
+Paleta de colores:
+Usa verdes suaves, beige natural y acentos en naranja o amarillo cálido.
+Ejemplo:
+
+Verde bosque (#2E7D32)
+
+Verde menta (#A5D6A7)
+
+Amarillo sol (#FFEB3B)
+
+Arena clara (#FFF8E1)
+
+Marrón tierra (#5D4037)
+
+Evita los fondos blancos planos; usa degradados suaves o texturas vegetales.
+
+Tipografía:
+
+Títulos: Poppins Bold o Montserrat ExtraBold.
+
+Texto: Open Sans o Lato Regular.
+
+Usa tamaño generoso y márgenes amplios; el espacio en blanco da elegancia.
+
+🌱 2. Diseño de la página principal
+
+Agrega un header hero con imagen de fondo (por ejemplo, estudiantes sembrando árboles) y un título animado tipo:
+
+“🌍 EcoCamilo – ¡La Camilo Torres se pinta de verde!”
+Con subtítulo:
+“Together for a cleaner world / Juntos por un mundo más limpio”
+
+En vez de mucho texto, usa bloques visuales o tarjetas con íconos que resuman las actividades: reciclaje, siembra, bazar, alianzas.
+
+Incluye un contador animado tipo:
+
+♻️ “Kg reciclados hasta hoy: 317.1”
+(esto da sensación de progreso real)
+
+🪴 3. Sección “Jornadas PRAE”
+
+Muestra los datos de reciclaje con un gráfico animado (usa Chart.js o ApexCharts) en lugar de una tabla simple.
+Por ejemplo, una gráfica de barras con los meses y los kilos recolectados.
+
+Incluye un collage interactivo de fotos: al hacer clic, se amplían en una ventana modal.
+
+Frase destacada en grande:
+
+🌾 “Cada jornada es una semilla de esperanza”
+
+🧩 4. Sección “Consejos ecológicos”
+
+Presenta los 10 consejos en tarjetas con animaciones al pasar el cursor (hover).
+
+Añade íconos grandes tipo FontAwesome: 🌳💧⚡♻️🌞
+
+Ejemplo visual:
+
+[🌳] Planta un árbol cada año  
+*Plant a tree every year*
+
+
+En modo oscuro, cambia el fondo a verde oscuro (#1B5E20) y texto en beige claro (#F1F8E9).
+
+👕 5. Sección “Bazar & Campañas”
+
+Usa fotos grandes con un filtro suave (overlay verde transparente).
+
+Añade un botón animado tipo “Saber más” o “Join us”.
+
+Coloca un banner con una frase motivadora:
+
+“Give your clothes a second life 👕🌎”
+“Dale una segunda vida a tu ropa”
+
+🌍 6. Sección “Alianzas”
+
+Muestra logos en blanco y color, con hover animado.
+
+Usa un efecto “slide-in” cuando aparecen en pantalla (AOS.js lo hace fácil).
+
+Incluye un carrusel de fotos o tarjetas con frases de aliados.
+
+📩 7. Sección “Contacto”
+
+Fondo tipo papel reciclado o textura natural.
+
+Botones con borde redondeado y efecto “pulse” al pasar el mouse.
+
+Frase inferior:
+
+“We’d love to hear from you! 💚 / ¡Nos encantaría saber de ti!”
+
+🌗 8. Modo oscuro y claro
+
+Implementa con Tailwind o un toggle en JS:
+
+🌞 Fondo claro: tonos crema y verde pastel.
+
+🌙 Fondo oscuro: verde profundo con texto beige.
+
+Transición suave (0.3s) entre ambos modos para que se vea profesional.
+
+🧠 9. Interactividad moderna
+
+Usa animaciones con AOS.js: fade-in, slide-up, zoom-in.
+
+Agrega scroll suave (smooth scroll) entre secciones.
+
+Incluir un pequeño efecto de partículas o burbujas verdes al fondo para dar sensación de naturaleza viva (con particles.js, opcional).
